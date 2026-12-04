@@ -1,0 +1,7 @@
+/app/config.php
+/app/profile.php
+/data/*.sqlite*
+/google-sheets/Code.setup.gs
+/image-tugas/
+/dist/
+/pengumpulan/

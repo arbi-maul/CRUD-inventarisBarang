@@ -1,0 +1,21 @@
+ID,Kode Barang,Nama Barang,Jumlah,Kondisi
+1,BR001,Laptop,10,Baik
+2,BR002,Proyektor,5,Baik
+3,BR003,Printer,3,Rusak
+4,BR004,Meja Komputer,12,Baik
+5,BR005,Kursi Kantor,18,Baik
+6,BR006,Monitor,8,Baik
+7,BR007,Keyboard,16,Baik
+8,BR008,Mouse,16,Baik
+9,BR009,Router,4,Baik
+10,BR010,Switch Jaringan,2,Rusak
+11,BR011,Kabel HDMI,9,Baik
+12,BR012,Stopkontak,7,Baik
+13,BR013,Webcam,6,Baik
+14,BR014,Headset,10,Baik
+15,BR015,Speaker,2,Rusak
+16,BR016,Scanner,2,Baik
+17,BR017,Papan Tulis,3,Baik
+18,BR018,Lemari Arsip,4,Baik
+19,BR019,UPS,3,Rusak
+20,BR020,Adaptor USB,11,Baik
